@@ -19,9 +19,7 @@ For a hypothetical arcade, I mapped repair and refund workflows and drafted acce
 I built a workbook that summarizes sales activity using fictional data.
 
 **[Chicago food inspections in Tableau](https://public.tableau.com/app/profile/jonathan.capalbo/viz/Chicago_Food_Inspections_17926114522930/3Geography)**  
-I worked on a team dashboard exploring where inspections failed and how failure rates changed over time.
-
-<a href="https://jonathancapalbo.me/chicago-food-inspections.html#findings"><img src="./assets/chicago-food-inspection-rates.png" width="380" alt="Of the Chicago food inspections with an evaluated outcome, 24.9% failed in 2023, 21.8% in 2024, and 21.1% in 2025. View the findings and inspection counts."></a>
+I worked on a team dashboard exploring where inspections failed and how failure rates changed over time. Among inspections with an evaluated outcome, the failure rate fell from 24.9% in 2023 to 21.1% in 2025.
 
 ## Open-source work
 
