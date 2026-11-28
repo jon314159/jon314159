@@ -1,21 +1,21 @@
 # Jonathan Capalbo
 
-At Comcast, I used an Excel tracker to see how I was doing against my monthly goals. When I checked the totals, I found that the formulas were skipping entire days. I fixed them so that every day's activity counted.
+At Comcast, I automated the daily reports my team of 10 used to track sales and schedule adherence. I’m looking for a permanent, full-time role in business analysis or reporting.
 
-I'm working on my master's in Business & Information Systems at NJIT and expect to finish in August 2028. I'm available now for a permanent, full-time role in business analysis or reporting. I'm open to remote work in the U.S. and willing to relocate.
+I’m working toward a master’s in Business & Information Systems at New Jersey Institute of Technology and expect to graduate in August 2028. I’m available to start now, open to remote work in the U.S., and willing to relocate.
 
 [Portfolio](https://jonathancapalbo.me/) · [Résumé](https://jonathancapalbo.me/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/jonathan-capalbo-2a00b9140)
 
 ## Selected projects
 
-### [Checking monthly totals in Excel](https://jonathancapalbo.me/sales-activity-tracker.html)
+### [Daily team reports with Power Automate](https://jonathancapalbo.me/report-distribution.html)
 
-I rebuilt my activity tracker with fictional data so you can follow one day's entries through to the monthly total. I later added Tableau and React views with AI assistance.
+My teammates used to search through messages and filter reports to find our numbers. I set up Power Automate to pull out our team’s figures and send them by email or Microsoft Teams. In the demo, you can choose a team and date to see the message it would receive.
 
-### [Getting daily reports to my team](https://jonathancapalbo.me/report-distribution.html)
+### [Excel sales activity tracker](https://jonathancapalbo.me/sales-activity-tracker.html)
 
-At Comcast, the daily reports my team needed were scattered across different messages. I used Power Automate to filter the reports and send them to our team of 10 through email and Teams. The case study shows how it worked using a fictional example.
+While checking my monthly totals at Comcast, I found that the formulas in my Excel tracker skipped whole days. I corrected the formulas and later rebuilt the workbook with fictional sales records. You can open it and check the monthly summary against the daily entries.
 
-### [Exploring Chicago food inspections in Tableau](https://jonathancapalbo.me/chicago-food-inspections.html)
+### [Chicago food inspections in Tableau](https://jonathancapalbo.me/chicago-food-inspections.html)
 
-How did food inspection results vary across Chicago, and how did they change over time? For a team project at NJIT, I built four Tableau dashboards using more than 123,000 city inspection records. You can pick a ZIP code and compare results from 2019 through 2025.
+For a team project at NJIT, I built four Tableau dashboards using 123,673 Chicago food inspection records from 2019 through 2025. I paired failure rates with inspection counts so readers comparing ZIP codes could see when a high percentage was based on just a few visits.
