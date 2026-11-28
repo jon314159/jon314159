@@ -2,7 +2,7 @@ At Comcast, I automated the daily reports my team of 10 used to track sales and 
 
 [Business analyst work](https://jonathancapalbo.me/#business-analyst) · [Reporting analyst work](https://jonathancapalbo.me/#reporting-analyst)
 
-I’m earning my master’s in Business & Information Systems at New Jersey Institute of Technology and expect to graduate in August 2028. I can start now and am open to remote work in the U.S. or relocation.
+I’m earning my master’s in Business & Information Systems at New Jersey Institute of Technology and expect to graduate in December 2027. I can start now and am open to remote work in the U.S. or relocation.
 
 ## Selected work
 
