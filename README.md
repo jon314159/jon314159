@@ -25,4 +25,4 @@ I worked on a team dashboard exploring where inspections failed and how failure 
 
 With substantial help from OpenAI Codex, I contributed verification code for a conditional result on integer multiplication. [Read my merged pull request](https://github.com/CrocSwap/integer-mult-bounds/pull/942)
 
-[Résumé (PDF)](https://jonathancapalbo.me/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/jonathan-capalbo-2a00b9140)
+[Résumés by role](https://jonathancapalbo.me/#resumes) · [LinkedIn](https://www.linkedin.com/in/jonathan-capalbo-2a00b9140)
