@@ -20,9 +20,3 @@ I built a workbook that summarizes sales activity using fictional data.
 
 **[Chicago food inspections in Tableau](https://public.tableau.com/app/profile/jonathan.capalbo/viz/Chicago_Food_Inspections_17926114522930/3Geography)**  
 I worked on a team dashboard exploring where inspections failed and how failure rates changed over time. Among inspections with an evaluated outcome, the failure rate fell from 24.9% in 2023 to 21.1% in 2025.
-
-## Open-source work
-
-With substantial help from OpenAI Codex, I contributed verification code for a conditional result on integer multiplication. [Read my merged pull request](https://github.com/CrocSwap/integer-mult-bounds/pull/942)
-
-[Résumés by role](https://jonathancapalbo.me/#resumes) · [LinkedIn](https://www.linkedin.com/in/jonathan-capalbo-2a00b9140)
