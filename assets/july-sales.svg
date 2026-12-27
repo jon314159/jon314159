@@ -37,7 +37,7 @@
   <g text-anchor="middle">
     <text x="485" y="140" font-size="21" font-weight="600">265</text>
     <text x="765" y="115" font-size="25" font-weight="700">304</text>
-    <text class="accent" x="854" y="34" font-size="25" font-weight="700">324</text>
+    <text class="accent" x="905" y="24" font-size="25" font-weight="700">324</text>
     <g font-size="19" font-weight="500">
       <text x="485" y="190">Jul 25</text><text x="765" y="190">Jul 29</text><text x="905" y="190">Jul 31</text>
     </g>
