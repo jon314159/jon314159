@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 254" width="960" height="254" role="img" aria-labelledby="name scene">
+  <title id="name">Jonathan Capalbo · Business analysis &amp; reporting</title>
+  <desc id="scene">A lighthouse on the Jersey Shore casts its beam across the water as a sailboat heads toward the inlet.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="960" height="254" rx="10"/></clipPath>
+    <linearGradient id="beam" x1="0" x2="1">
+      <stop stop-color="#f1b45d" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ffe7ac" stop-opacity=".54"/>
+    </linearGradient>
+    <linearGradient id="haze" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#0a1c2d"/>
+      <stop offset="1" stop-color="#3966ae"/>
+    </linearGradient>
+    <linearGradient id="night">
+      <stop stop-color="#0a1c2d"/>
+      <stop offset="1" stop-color="#0a1c2d" stop-opacity="0"/>
+    </linearGradient>
+    <path id="gull" d="M0 3Q9 0 14 7Q16 0 26 0Q18 2 14 11Q10 5 0 3Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="#0a1c2d" d="M0 0H960V254H0Z"/>
+    <path fill="url(#haze)" d="M375 0H960V184H375Z"/>
+    <circle cx="755" cy="132" r="81" fill="#f6c375"/>
+    <path fill="#ffdb99" d="M675 119a81 81 0 0 1 160 0Z"/>
+    <path fill="#c9d5e1" opacity=".7" d="M868 76h92v3H844zM883 68h77v5h-46zM587 114h112l-26 3H560zM605 108h55l10 3h-89z"/>
+    <path fill="#ffdfa5" d="M638 142h147l-49 3H616zM717 154h-99l-26 2h77zM903 108h57v5H870z"/>
+    <path fill="#274c88" d="M844 139l53-35 26-6 37-23v109H762z"/>
+    <path fill="#132f58" d="M443 182l50-9 43 5 68-3 32-5 27 2 30-5 24 6 25-5 46-1 55-17 31 4 48-17 38 3v46H443Z"/>
+    <path fill="#0b2037" d="M636 178l8-4 12-1 7-4 4 4h14l14-4 26 6 12-4 20-2 19-5 20 4 35-12 31 3 38-11 64-2v40H605z"/>
+    <path fill="#0c2950" d="M375 181H960v73H375Z"/>
+    <path fill="#608ed9" d="M426 181h432l-130 3H453zM500 191h369l-127 3-185-1zM703 199H548l-39 2h158zM470 214l69-1 98 2 40 1-111 1zM565 238l103-4 33 3-64 2zm-59-11 75-2 36 2-89 2zM722 207l-61 2 40 2 52-2z"/>
+    <path fill="#b7ccff" d="M470 186h118l-65 2zm135 1 145-1-26 3H610zm-18 18 68-1 18 2-96 1zm-109 15 55-1 20 2-71 1zm55 22 68-1 41 3H523zm130-17 40-3 32 2-40 3z"/>
+    <path fill="#ffd487" d="M676 181h150v3H660zm27 5h101l-21 3-92-1zm-30 6h124l-43 3-72-1zm40 6h56l-21 3-42 1zm-47 7 70-2-21 4h-44zm50 6 40-2-14 4-34 1zm-42 8 41-2-16 4-41 1zm44 12 24-2 9 2-50 3z"/>
+    <path fill="#254e83" d="M959 158l-29-11-27 4-16 9-48-3-42 6-14-4-25 8-41 6-19 9h262z"/>
+    <path fill="#08192b" d="M960 140l-22 3-9 7-14-1-8 8-31 1-9 5-33-4-19 6-31-5-19 8-21-1-21 11-26 4 28 3 235 38Z"/>
+    <path fill="#638dd2" d="M755 173l17-7 27 1-8 3-18-1zm94-6 16-4 36 4-31 2zm54-7 15-8 12 3z"/>
+    <g transform="translate(853,117)">
+      <path fill="#b7ccff" d="M-13 43V15L4 2l19 13v29z"/>
+      <path fill="#274978" d="M23 15h31v29H23z"/>
+      <path fill="#0b1f33" d="M-19 17 3-2h33l23 19H21L3 3l-16 14z"/>
+      <path fill="#0b1f33" d="M-4 43V25H6v18zm44-47h7V9h-7z"/>
+      <path fill="#ffe1a6" d="M-2 12h6v7h-6zm14 12h6v8h-6zm17 0h6v8h-6zm13 0h6v8h-6z"/>
+    </g>
+    <path fill="url(#beam)" d="M801 51 392 28v99l409-71Z"/>
+    <g transform="translate(807,0)">
+      <path fill="#fbfaf6" d="M-12 73h24l14 91h-52z"/>
+      <path fill="#7a9dd7" d="M0 73h12l14 91h-13z"/>
+      <path fill="#294578" d="M9 73h3l14 91h-6z"/>
+      <path fill="#244cbc" d="M-12 73h24l6 42h-36z"/>
+      <path fill="#143269" d="M1 73h11l6 42H6Z"/>
+      <path fill="#0a1c2d" d="M-23 66h46v5l-9 4h-28l-9-4zM-15 43h30v20h-30zM-18 43v-3l6-3Q-10 28 0 26q10 2 12 11l6 3v3zM-2 25l2-12 2 12z"/>
+      <circle cy="24" r="2.5" fill="#fbfaf6"/>
+      <path fill="#ffe3a1" d="M-11 46h5v13h-5zm8 0h7v13h-7zm10 0h4v13H7z"/>
+      <path stroke="#0a1c2d" stroke-width="2" fill="none" d="M-22 67V57h44v10m-39-10v10m34-10v10"/>
+      <path stroke="#fbfaf6" stroke-width="1.4" d="M-20 64h39M-13 41H9"/>
+      <path fill="#0a1c2d" d="M-8 86h6v10h-6zm-4 38h7v10h-7zm5 40v-16a5 5 0 0 1 10 0v16z"/>
+      <path fill="#f1b45d" d="M-7 87h3v7h-3zm-4 38h4v6h-4z"/>
+    </g>
+    <path fill="#08192b" d="M960 138l-57 27-30-3-25 7-48-7-25 16-33 5-21 11 43 5-10 6 72 6-39 12-32 15-61 16h266z"/>
+    <path fill="#2a508c" d="M960 150l-35 14-27 1-11 10 32-4 41-15zm-132 24 17-3 24 10-25-3-16 5-36 3zm-78 16 23-7 20 3-35 7zm56 14 25-9 10 4-15 5zm52 16 20-10 61-10-32 14zM711 252l55-18 50-6-45 10z"/>
+    <path fill="#b7ccff" d="M818 199l-34 2-32 8 19-1 13-4 10 1zm-56 26-23 7 16-1 22-5 38-2 12-4zM633 251l27-4 14 2 44-6-26 7-19 1-14-1zm206-64 14-5 22 1-17 3zm-110 3-8 3 18 1z"/>
+    <path fill="#0a1c2d" d="M960 210l-30 5-17 18-39-8-29 9-27 20h142z"/>
+    <path fill="#5474a5" d="M880 225l-36 9-14 13 20-9 30-10 14 2zm44-3 7-7 29-6-11 7z"/>
+    <path fill="#08192b" d="M546 178h56l-11 9h-35z"/>
+    <path fill="#fbfaf6" d="M577 121l-2 53-25 1q21-20 27-54zm4 10 15 42-16 1z"/>
+    <path fill="#8ca9e4" d="M574 148l-3 25h-16q11-5 19-25z"/>
+    <path stroke="#c9d5e1" stroke-width="1.4" d="M578 119v60m-28 2h45"/>
+    <path fill="#f1b45d" d="M578 119h-13l13 5z"/>
+    <path fill="#7294c2" d="M564 191h26l-6 2h-24zm1 5h17l6 2h-25z"/>
+    <g fill="#e4edff">
+      <use href="#gull" transform="translate(613 80) rotate(-13) scale(1.15)"/>
+      <use href="#gull" transform="translate(645 60) rotate(14) scale(.76)"/>
+      <use href="#gull" transform="translate(586 64) rotate(-8) scale(.59)"/>
+    </g>
+    <path fill="url(#night)" d="M374 0h173v254H374z"/>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" fill="#fbfaf6">
+      <text x="36" y="88" font-size="77" letter-spacing="-4.3" font-weight="700">Jonathan</text>
+      <text x="36" y="159" font-size="77" letter-spacing="-4.3" font-weight="700" fill="#b7ccff">Capalbo</text>
+      <text x="40" y="215" font-size="28" letter-spacing="-.85" font-weight="550">Business analysis &amp; reporting</text>
+    </g>
+  </g>
+</svg>

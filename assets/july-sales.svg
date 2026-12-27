@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="206" viewBox="0 0 960 206" role="img" aria-labelledby="title desc">
+  <title id="title">Did July meet its goal?</title>
+  <desc id="desc">Fictional Excel example. Cumulative sales from July 25 through 31 were 265, 277, 286, 295, 304, 316 and 324 units. The goal was 310.</desc>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; fill: #0b1f33 }
+    .paper { fill: #f4f3ef }
+    .accent { fill: #2147be }
+    .total { fill: none; stroke: #2147be }
+    .guide { stroke: #5e6b76 }
+    .point { fill: #2147be; stroke: #f4f3ef; stroke-width: 3 }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #fbfaf6 }
+      .paper { fill: #13283c }
+      .accent { fill: #b7ccff }
+      .total { stroke: #b7ccff }
+      .guide { stroke: #a2b3c6 }
+      .point { fill: #b7ccff; stroke: #13283c }
+    }
+  </style>
+  <rect class="paper" width="960" height="206" rx="10"/>
+  <text class="accent" x="34" y="44" font-size="20" font-weight="650">Excel · Fictional sales data</text>
+  <text x="32" y="94" font-size="35" letter-spacing="-1.4" font-weight="700">Did July meet its goal?</text>
+  <g font-size="22" letter-spacing="-.35">
+    <text x="34" y="137">The last two days took July from</text>
+    <text x="34" y="166">6 units below goal to 14 above it.</text>
+  </g>
+  <path class="guide" stroke-dasharray="6 5" stroke-width="2" d="M467 67H930"/>
+  <text x="470" y="54" font-size="20" font-weight="550">Goal · 310 units</text>
+  <path class="total" stroke-linejoin="round" stroke-width="4.5" d="M485 157 555 133 625 115 695 97 765 79 835 55 905 39"/>
+  <path class="guide" stroke-dasharray="3 5" stroke-width="1.5" d="M765 124v40M905 53v111"/>
+  <g class="point">
+    <circle cx="485" cy="157" r="5"/><circle cx="555" cy="133" r="5"/>
+    <circle cx="625" cy="115" r="5"/><circle cx="695" cy="97" r="5"/>
+    <circle cx="765" cy="79" r="8.5"/><circle cx="835" cy="55" r="6"/>
+    <circle cx="905" cy="39" r="9"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="485" y="140" font-size="21" font-weight="600">265</text>
+    <text x="765" y="115" font-size="25" font-weight="700">304</text>
+    <text class="accent" x="854" y="34" font-size="25" font-weight="700">324</text>
+    <g font-size="19" font-weight="500">
+      <text x="485" y="190">Jul 25</text><text x="765" y="190">Jul 29</text><text x="905" y="190">Jul 31</text>
+    </g>
+  </g>
+</svg>

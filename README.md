@@ -1,16 +1,26 @@
-At Comcast, I automated the daily reports my team of 10 used to track sales and schedule adherence. I’m looking for a permanent, full-time role in business analysis or reporting.
+<p><a href="https://jonathancapalbo.me/">
+  <picture>
+    <source media="(max-width: 620px), (min-width: 768px) and (max-width: 979px)" srcset="assets/shore-narrow.svg">
+    <img src="assets/shore.svg" width="100%" alt="Jonathan Capalbo · Business analysis and reporting · Visit my portfolio">
+  </picture>
+</a></p>
 
-[Business analyst work](https://jonathancapalbo.me/#business-analyst) · [Reporting analyst work](https://jonathancapalbo.me/#reporting-analyst)
+At Comcast, I automated the daily reports my team of 10 used to track sales and schedule adherence. I used [Power Automate](https://jonathancapalbo.me/report-distribution.html#example) to send just our team’s numbers by email or Microsoft Teams.
 
-I’m earning my master’s in Business & Information Systems at New Jersey Institute of Technology and expect to graduate in December 2027. I can start now and am open to remote work in the U.S. or relocation.
+I’m available now for a permanent, full-time role in business analysis or reporting. I’m open to remote work in the U.S. or relocation. I expect to finish my master’s in Business & Information Systems at NJIT in December 2027.
 
-## Selected work
+**[Business analysis](https://jonathancapalbo.me/#business-analyst)** · **[Reporting](https://jonathancapalbo.me/#reporting-analyst)** · **[Résumés](https://jonathancapalbo.me/#resumes)**
 
-**[Daily reports in Power Automate](https://jonathancapalbo.me/report-distribution.html#example)**\
-We used to search the full reports for our team’s numbers. I set up Power Automate to send us just our results by email or Microsoft Teams.
+<p><a href="https://jonathancapalbo.me/sales-activity-tracker.html#walkthrough">
+  <picture>
+    <source media="(max-width: 620px), (min-width: 768px) and (max-width: 979px)" srcset="assets/july-sales-narrow.svg">
+    <img src="assets/july-sales.svg" width="100%" alt="Open the Excel walkthrough. In the fictional example, sales reached 304 units on July 29 and 324 on July 31, above the goal of 310.">
+  </picture>
+</a></p>
 
-**[Find the missing sales in Excel](https://jonathancapalbo.me/sales-activity-tracker.html#walkthrough)**\
-I fixed formulas that left entire days out of my sales totals. In this five-minute demo with fictional data, counting the two missing days takes July from 304 to 324 units, above the 310-unit goal.
+I fixed Excel formulas that left entire days out of my sales totals. In this [five-minute walkthrough](https://jonathancapalbo.me/sales-activity-tracker.html#walkthrough), you can find the two missing days and verify the new total of 324 units against sales by product.
+
+## More work
 
 **[Arcade ticketing requirements and acceptance tests](https://jonathancapalbo.me/arcade-ticketing-evidence.html#traceability)**\
 I wrote 10 requirements and designed 14 acceptance tests for a fictional arcade’s repair and refund workflows. One test covers what happens when a technician reports a fix but the machine still won’t start.
