@@ -6,17 +6,17 @@ I’m earning my master’s in Business & Information Systems at New Jersey Inst
 
 ## Selected work
 
-**[Daily report automation](https://jonathancapalbo.me/report-distribution.html#example)**  
-I built Power Automate flows to filter and send daily sales and schedule adherence reports by email or Microsoft Teams.
+**[Daily reports in Power Automate](https://jonathancapalbo.me/report-distribution.html#example)**\
+We used to search the full reports for our team’s numbers. I set up Power Automate to send us just our results by email or Microsoft Teams.
 
-**[Oracle SQL movie rentals](https://gist.github.com/jon314159/3cc60945a4f82bba43e5fe5982511398)**  
-I wrote a read-only view that shows which movie copies are still on loan.
+**[Find the missing sales in Excel](https://jonathancapalbo.me/sales-activity-tracker.html#walkthrough)**\
+I fixed formulas that left entire days out of my sales totals. In this five-minute demo with fictional data, counting the two missing days takes July from 304 to 324 units, above the 310-unit goal.
 
-**[Arcade ticketing requirements](https://jonathancapalbo.me/arcade-ticketing-evidence.html#traceability)**  
-For a hypothetical arcade, I mapped repair and refund workflows and drafted acceptance tests.
+**[Arcade ticketing requirements and acceptance tests](https://jonathancapalbo.me/arcade-ticketing-evidence.html#traceability)**\
+I wrote 10 requirements and designed 14 acceptance tests for a fictional arcade’s repair and refund workflows. One test covers what happens when a technician reports a fix but the machine still won’t start.
 
-**[Excel sales tracker (.xlsx)](https://jonathancapalbo.me/downloads/Fictional_Sales_Activity_Tracker.xlsx)**  
-I built a workbook that summarizes sales activity using fictional data.
+**[Chicago food inspections in Tableau](https://jonathancapalbo.me/chicago-food-inspections.html#findings)**\
+I built all four Tableau dashboards for our team project using 123,673 inspection records. I compared failure rates by year, ZIP code and facility type.
 
-**[Chicago food inspections in Tableau](https://public.tableau.com/app/profile/jonathan.capalbo/viz/Chicago_Food_Inspections_17926114522930/3Geography)**  
-I worked on a team dashboard exploring where inspections failed and how failure rates changed over time. Among inspections with an evaluated outcome, the failure rate fell from 24.9% in 2023 to 21.1% in 2025.
+**[Preventing double checkouts in Oracle SQL](https://jonathancapalbo.me/sql-movie-rental.html#validation)**\
+My movie rental database passed 43 checks, but I could still check out the same copy twice. I found the gap and tested a fix that limits each copy to one open rental.
