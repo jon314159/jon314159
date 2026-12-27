@@ -7,7 +7,7 @@
 
 At Comcast, I automated the daily reports my team of 10 used to track sales and schedule adherence. I used [Power Automate](https://jonathancapalbo.me/report-distribution.html#example) to send just our team’s numbers by email or Microsoft Teams.
 
-I’m available now for a permanent, full-time role in business analysis or reporting. I’m open to remote work in the U.S. or relocation. I expect to finish my master’s in Business & Information Systems at NJIT in December 2027.
+I’m available for a permanent, full-time role in business analysis, reporting or operations. I’m based in Point Pleasant, New Jersey, and open to remote work in the U.S., hybrid roles and relocation. I expect to finish my master’s in Business and Information Systems at NJIT in December 2027.
 
 **[Business analysis](https://jonathancapalbo.me/#business-analyst)** · **[Reporting](https://jonathancapalbo.me/#reporting-analyst)** · **[Résumés](https://jonathancapalbo.me/#resumes)**
 
@@ -18,7 +18,7 @@ I’m available now for a permanent, full-time role in business analysis or repo
   </picture>
 </a></p>
 
-I fixed Excel formulas that left entire days out of my sales totals. In this [five-minute walkthrough](https://jonathancapalbo.me/sales-activity-tracker.html#walkthrough), you can find the two missing days and verify the new total of 324 units against sales by product.
+At Comcast, I fixed Excel formulas that left entire days out of my sales totals. I rebuilt the tracker with fictional data for this [five-minute walkthrough](https://jonathancapalbo.me/sales-activity-tracker.html#walkthrough). You can find the two missing days and verify July’s total of 324 units against sales by product.
 
 ## More work
 
@@ -29,4 +29,4 @@ I wrote 10 requirements and designed 14 acceptance tests for a fictional arcade�
 I built all four Tableau dashboards for our team project using 123,673 inspection records. I compared failure rates by year, ZIP code and facility type.
 
 **[Preventing double checkouts in Oracle SQL](https://jonathancapalbo.me/sql-movie-rental.html#validation)**\
-My movie rental database passed 43 checks, but I could still check out the same copy twice. I found the gap and tested a fix that limits each copy to one open rental.
+My movie rental database passed 43 checks, but I could still check out the same copy twice. I used AI to help write a separate fix and tested that it limits each copy to one open rental.
