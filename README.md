@@ -5,7 +5,7 @@
   </picture>
 </a></p>
 
-At Comcast, I automated the daily reports my team of 10 used to track sales and schedule adherence. I used [Power Automate](https://jonathancapalbo.me/report-distribution.html#example) to send just our team’s numbers by email or Microsoft Teams.
+At Comcast, I used [Power Automate](https://jonathancapalbo.me/report-distribution.html#example) to send daily sales and schedule adherence reports to my team of 10. I also fixed Excel formulas that left entire days out of my monthly sales totals.
 
 I’m available for a permanent, full-time role in business analysis, reporting or operations. I’m based in Point Pleasant, New Jersey, and open to remote work in the U.S., hybrid roles and relocation. I expect to finish my master’s in Business and Information Systems at NJIT in December 2027.
 
@@ -18,7 +18,7 @@ I’m available for a permanent, full-time role in business analysis, reporting 
   </picture>
 </a></p>
 
-At Comcast, I fixed Excel formulas that left entire days out of my sales totals. I rebuilt the tracker with fictional data for this [five-minute walkthrough](https://jonathancapalbo.me/sales-activity-tracker.html#walkthrough). You can find the two missing days and verify July’s total of 324 units against sales by product.
+I rebuilt the tracker with sample data for this [five-minute walkthrough](https://jonathancapalbo.me/sales-activity-tracker.html#walkthrough). You can find the two missing days and verify July’s total of 324 units against sales by product.
 
 ## More work
 
