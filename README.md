@@ -5,11 +5,19 @@
   </picture>
 </a></p>
 
-At Comcast, I used [Power Automate](https://jonathancapalbo.me/report-distribution.html#example) to send daily sales and schedule adherence reports to my team of 10. I also fixed Excel formulas that left entire days out of my monthly sales totals.
+At Comcast, I automated [daily sales and schedule adherence reports](https://jonathancapalbo.me/report-distribution.html#contribution) for my team of 10 with Power Automate. I also wrote Excel VBA macros to archive sales and helped a coworker [recover a month of records](https://jonathancapalbo.me/sales-activity-tracker.html#workplace-example) after an accidental reset.
 
-I’m available for a permanent, full-time role in business analysis, reporting or operations. I’m based in Point Pleasant, New Jersey, and open to remote work in the U.S., hybrid roles and relocation. I expect to finish my master’s in Business and Information Systems at NJIT in December 2027.
+I’m looking for a permanent, full-time role in business analysis, reporting or operations. I’m based in Point Pleasant, New Jersey, and open to remote work in the U.S., hybrid roles and relocation. I expect to finish my master’s in Business and Information Systems at NJIT in December 2027.
 
-**[Business analysis](https://jonathancapalbo.me/#business-analyst)** · **[Reporting](https://jonathancapalbo.me/#reporting-analyst)** · **[Résumés](https://jonathancapalbo.me/#resumes)**
+[Business analysis](https://jonathancapalbo.me/#business-analyst) · [Reporting and data](https://jonathancapalbo.me/#reporting-analyst) · [Systems support](https://jonathancapalbo.me/#systems-operations) · [Project coordination](https://jonathancapalbo.me/#project-coordinator) · **[Résumés](https://jonathancapalbo.me/#resumes)**
+
+## Skills
+
+- **Reporting** · Excel PivotTables, lookups and VBA macros. Tableau dashboards and calculated fields.
+- **Data analysis** · Python with pandas and scikit-learn. Oracle SQL joins, subqueries and views. Data reconciliation in SQLite.
+- **Business analysis** · Process mapping, gap analysis, requirements, user stories and acceptance criteria.
+- **Systems support** · At Comcast, I logged issues in ServiceNow, shared steps to reproduce them and retested fixes.
+- **Development and testing** · Java, Jupyter Notebook, pytest, Docker Compose and GitHub Actions.
 
 <p><a href="https://jonathancapalbo.me/sales-activity-tracker.html#walkthrough">
   <picture>
@@ -18,15 +26,30 @@ I’m available for a permanent, full-time role in business analysis, reporting 
   </picture>
 </a></p>
 
-I rebuilt the tracker with sample data for this [five-minute walkthrough](https://jonathancapalbo.me/sales-activity-tracker.html#walkthrough). You can find the two missing days and verify July’s total of 324 units against sales by product.
+I fixed Excel formulas that skipped entire days of sales. In this [five-minute walkthrough](https://jonathancapalbo.me/sales-activity-tracker.html#walkthrough), including July 30 and 31 brings the total from 304 to 324 units. The demo uses fictional data and contains no macros.
 
-## More work
+## Python and SQL projects
 
-**[Arcade ticketing requirements and acceptance tests](https://jonathancapalbo.me/arcade-ticketing-evidence.html#traceability)**\
-I wrote 10 requirements and designed 14 acceptance tests for a fictional arcade’s repair and refund workflows. One test covers what happens when a technician reports a fix but the machine still won’t start.
+**[Visit Close](https://jonathancapalbo.me/visit-close.html) · Python and SQLite**\
+How could a $450 fee leave a $700 balance? A test query counted the fee twice. [Grouping charges by visit](https://github.com/jon314159/JonathanCapalbo.me/blob/main/downloads/Visit_Close.sql) gives the correct $250 balance. The script reconciled 120 fictional visits and passed [all 15 checks](https://github.com/jon314159/JonathanCapalbo.me/blob/main/downloads/Visit_Close_Checks.csv).
 
-**[Chicago food inspections in Tableau](https://jonathancapalbo.me/chicago-food-inspections.html#findings)**\
-I built all four Tableau dashboards for our team project using 123,673 inspection records. I compared failure rates by year, ZIP code and facility type.
+**[Role Qualification Analysis](https://github.com/jon314159/role-qualification-analysis) · Python and SQLite**\
+I wrote rules to distinguish missing evidence from unmet requirements. Across [20 fictional profiles and 165 postings](https://jonathancapalbo.me/qualification-analysis.html#study), simulated replies increased shortlist entries from 23 to 35. The repository lets you replay three examples.
 
-**[Preventing double checkouts in Oracle SQL](https://jonathancapalbo.me/sql-movie-rental.html#validation)**\
-My movie rental database passed 43 checks, but I could still check out the same copy twice. I used AI to help write a separate fix and tested that it limits each copy to one open rental.
+**[Bike-sharing demand](https://github.com/jon314159/bike-sharing-demand) · pandas and scikit-learn**\
+My Random Forest identified 1,970 of 2,174 busy hours in historical test data. [Compare my NJIT team’s four models](https://jonathancapalbo.me/bike-sharing.html#costs) by changing the cost of a missed rush or a false alarm.
+
+**[Movie rentals](https://github.com/jon314159/oracle-movie-rentals) · Oracle SQL**\
+My NJIT team’s six-table Oracle database allowed two open rentals for the same copy. My [separate revision](https://jonathancapalbo.me/sql-movie-rental.html#revision) blocks double checkouts and returns dated before checkout.
+
+**[Calculator API](https://github.com/jon314159/fastapi-calculator) · FastAPI, PostgreSQL and Docker Compose**\
+In this course project, you can save a calculation in the browser, edit it through the REST API and see the updated result in your history.
+
+I used AI assistance for Visit Close, Role Qualification Analysis and the Oracle revision.
+
+## Reporting and business analysis
+
+- **[Chicago food inspections](https://jonathancapalbo.me/chicago-food-inspections.html#findings).** I helped my NJIT team build four Tableau dashboards from 123,673 inspections. I chose charts and metrics, checked filtered failure rates by hand and [combined four recordings into our presentation](https://jonathancapalbo.me/chicago-food-inspections.html#team-presentation).
+- **[Arcade ticketing](https://jonathancapalbo.me/arcade-ticketing-evidence.html#traceability).** I mapped repair handoffs and linked 10 requirements to 14 planned acceptance tests for a fictional arcade.
+- **[Registrar knowledge portal](https://jonathancapalbo.me/servicenow-njit-registrar.html#article-revision).** In an NJIT lab, I organized 42 articles into 12 ServiceNow categories and rewrote a guide to registration errors.
+- **[Job search tracking](https://jonathancapalbo.me/job-search-operations.html#contribution).** I adapted an existing Python tool. On the same 83 saved results, my revision found 27 usable job descriptions, up from 19.
