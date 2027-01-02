@@ -45,8 +45,6 @@ My NJIT team’s six-table Oracle database allowed two open rentals for the same
 **[Calculator API](https://github.com/jon314159/fastapi-calculator) · FastAPI, PostgreSQL and Docker Compose**\
 In this course project, you can save a calculation in the browser, edit it through the REST API and see the updated result in your history.
 
-I used AI assistance for Visit Close, Role Qualification Analysis and the Oracle revision.
-
 ## Reporting and business analysis
 
 - **[Chicago food inspections](https://jonathancapalbo.me/chicago-food-inspections.html#findings).** I helped my NJIT team build four Tableau dashboards from 123,673 inspections. I chose charts and metrics, checked filtered failure rates by hand and [combined four recordings into our presentation](https://jonathancapalbo.me/chicago-food-inspections.html#team-presentation).
